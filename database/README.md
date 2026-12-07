@@ -1,6 +1,6 @@
 # 🗄️ Module `database/` — Base de Données Relationnelle Commune
 
-> **Responsable principal :** 👤 Développeur B (en validation avec 👤 Développeur A)  
+> **Responsable principal :** 👤 Samir (Dev B, en validation avec 👤 AYOUB)  
 > **Livrable associé :** #7 — *Les scripts de création de la base de données*
 
 ---

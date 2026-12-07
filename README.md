@@ -2,7 +2,7 @@
 
 > **Module :** Applications Réparties (Master M2I — Semestre 3)  
 > **Sujet :** Groupe 6 — Gestion des rendez-vous médicaux  
-> **Travail en binôme :** Développeur A (`Binôme 1`) & Développeur B (`Binôme 2`)
+> **Travail en binôme :** AYOUB (Développeur A) & Samir (Développeur B)
 
 ---
 
@@ -191,8 +191,8 @@ sequenceDiagram
 
 Le projet est structuré en modules indépendants pour permettre un développement parallèle efficace entre les deux membres du binôme :
 
-### 👤 Développeur A (Moi) — *Pôle Socle, Java RMI & Client Patient*
-1. **Conception partagée (avec Binôme B)** : Validation du schéma BDD (`database/`) et des contrats dans `med-common/`.
+### 👤 AYOUB (Développeur A) — *Pôle Socle, Java RMI & Client Patient*
+1. **Conception partagée (avec Samir)** : Validation du schéma BDD (`database/`) et des contrats dans `med-common/`.
 2. **Module `med-rmi-server`** :
    - Mise en place du registre RMI (`LocateRegistry.createRegistry(1099)`).
    - Service d'authentification (`AuthRemoteImpl`) avec gestion de `SessionToken` en mémoire et expiration.
@@ -201,8 +201,8 @@ Le projet est structuré en modules indépendants pour permettre un développeme
 3. **Module `med-clients/client-patient-rmi`** :
    - Client complet permettant l'inscription, la connexion, la recherche de médecins/créneaux, la prise/annulation de RDV et la consultation de l'historique.
 
-### 👤 Développeur B (Mon Collègue) — *Pôle EJB WildFly, Sécurité & Client Staff*
-1. **Conception partagée (avec Binôme A)** : Scripts SQL (`database/schema.sql`, `seed.sql`) et configuration DataSource WildFly.
+### 👤 Samir (Développeur B) — *Pôle EJB WildFly, Sécurité & Client Staff*
+1. **Conception partagée (avec AYOUB)** : Scripts SQL (`database/schema.sql`, `seed.sql`) et configuration DataSource WildFly.
 2. **Module `med-ejb-server`** :
    - Entités JPA (`persistence.xml` avec `<shared-cache-mode>NONE</shared-cache-mode>`).
    - Session Beans `@Stateless` : `PlanningServiceBean`, `ConsultationServiceBean`, `AdminServiceBean`, `AuditServiceBean`.

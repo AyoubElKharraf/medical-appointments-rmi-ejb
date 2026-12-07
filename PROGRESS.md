@@ -5,9 +5,9 @@ Ce document permet de suivre l'avancement du mini-projet **MedAppoint (Groupe 6)
 > 🤖 **Note pour l'Agent IA :** Consultez [AGENTS.md](AGENTS.md) pour les règles de suivi. Après chaque tâche terminée, cochez automatiquement la ligne correspondante ici (`⬜ À faire` → `✅ Fait`, `[ ]` → `[x]`) ainsi que dans le `README.md` du module concerné.
 
 **Légende des responsables :**
-- 👤 **Dev A (Moi)** : Socle commun, Serveur RMI/JDBC, Client Patient
-- 👤 **Dev B (Collègue)** : Base de données, Serveur EJB/JPA/WildFly, Client Médecin & Secrétaire
-- 🤝 **Binôme (A & B)** : Travail collaboratif, intégration, tests & soutenance
+- 👤 **AYOUB (Dev A)** : Socle commun, Serveur RMI/JDBC, Client Patient
+- 👤 **Samir (Dev B)** : Base de données, Serveur EJB/JPA/WildFly, Client Médecin & Secrétaire
+- 🤝 **Binôme (AYOUB & Samir)** : Travail collaboratif, intégration, tests & soutenance
 
 ---
 
@@ -15,14 +15,14 @@ Ce document permet de suivre l'avancement du mini-projet **MedAppoint (Groupe 6)
 
 | Tâche | Responsable | Statut | Notes |
 | :--- | :---: | :---: | :--- |
-| Validation de l'architecture et répartition RMI/EJB | 🤝 A & B | ✅ Fait | Voir `README.md` |
-| Initialisation structure Maven multi-modules (`pom.xml` parent + sous-modules) | 👤 Dev A | ⬜ À faire | |
-| Rédaction de `database/schema.sql` (6 tables + contraintes FK/UK) | 👤 Dev B | ⬜ À faire | |
-| Rédaction de `database/seed.sql` (patients, médecins, créneaux, rôles) | 👤 Dev B | ⬜ À faire | Mots de passe hashés |
-| Création des Enums et DTOs `Serializable` dans `med-common` | 👤 Dev A | ⬜ À faire | |
-| Création des Exceptions métier (`CreneauIndisponibleException`, etc.) | 👤 Dev A | ⬜ À faire | |
-| Définition des interfaces RMI (`AuthRemote`, `PatientRendezVousRemote`) | 👤 Dev A | ⬜ À faire | |
-| Définition des interfaces EJB `@Remote` (`PlanningServiceRemote`, etc.) | 👤 Dev B | ⬜ À faire | |
+| Validation de l'architecture et répartition RMI/EJB | 🤝 AYOUB & Samir | ✅ Fait | Voir `README.md` |
+| Initialisation structure Maven multi-modules (`pom.xml` parent + sous-modules) | 👤 AYOUB | ⬜ À faire | |
+| Rédaction de `database/schema.sql` (6 tables + contraintes FK/UK) | 👤 Samir | ⬜ À faire | |
+| Rédaction de `database/seed.sql` (patients, médecins, créneaux, rôles) | 👤 Samir | ⬜ À faire | Mots de passe hashés |
+| Création des Enums et DTOs `Serializable` dans `med-common` | 👤 AYOUB | ⬜ À faire | |
+| Création des Exceptions métier (`CreneauIndisponibleException`, etc.) | 👤 AYOUB | ⬜ À faire | |
+| Définition des interfaces RMI (`AuthRemote`, `PatientRendezVousRemote`) | 👤 AYOUB | ⬜ À faire | |
+| Définition des interfaces EJB `@Remote` (`PlanningServiceRemote`, etc.) | 👤 Samir | ⬜ À faire | |
 
 ---
 
@@ -30,14 +30,14 @@ Ce document permet de suivre l'avancement du mini-projet **MedAppoint (Groupe 6)
 
 | Tâche | Responsable | Statut | Notes |
 | :--- | :---: | :---: | :--- |
-| Configuration connexion JDBC (`DatabaseConnectionManager`) | 👤 Dev A | ⬜ À faire | |
-| Implémentation `AuthRemoteImpl` (inscription, login, `SessionToken` + expiration) | 👤 Dev A | ⬜ À faire | |
-| Contrôle d'autorisation par rôle `PATIENT` sur chaque méthode RMI | 👤 Dev A | ⬜ À faire | Lève `SecurityException` |
-| Implémentation consultation médecins et créneaux disponibles | 👤 Dev A | ⬜ À faire | |
-| **Scénario Transactionnel 1** : Prise de RDV (`setAutoCommit(false)`, `FOR UPDATE`, `commit`, `rollback`) | 👤 Dev A | ⬜ À faire | Exigence 4.3 |
-| Annulation / modification de RDV par le patient | 👤 Dev A | ⬜ À faire | |
-| Démarrage du registre RMI (`LocateRegistry.createRegistry(1099)`) | 👤 Dev A | ⬜ À faire | |
-| Développement du client `client-patient-rmi` (menu interactif / UI + gestion erreurs réseau) | 👤 Dev A | ⬜ À faire | |
+| Configuration connexion JDBC (`DatabaseConnectionManager`) | 👤 AYOUB | ⬜ À faire | |
+| Implémentation `AuthRemoteImpl` (inscription, login, `SessionToken` + expiration) | 👤 AYOUB | ⬜ À faire | |
+| Contrôle d'autorisation par rôle `PATIENT` sur chaque méthode RMI | 👤 AYOUB | ⬜ À faire | Lève `SecurityException` |
+| Implémentation consultation médecins et créneaux disponibles | 👤 AYOUB | ⬜ À faire | |
+| **Scénario Transactionnel 1** : Prise de RDV (`setAutoCommit(false)`, `FOR UPDATE`, `commit`, `rollback`) | 👤 AYOUB | ⬜ À faire | Exigence 4.3 |
+| Annulation / modification de RDV par le patient | 👤 AYOUB | ⬜ À faire | |
+| Démarrage du registre RMI (`LocateRegistry.createRegistry(1099)`) | 👤 AYOUB | ⬜ À faire | |
+| Développement du client `client-patient-rmi` (menu interactif / UI + gestion erreurs réseau) | 👤 AYOUB | ⬜ À faire | |
 
 ---
 
@@ -45,15 +45,15 @@ Ce document permet de suivre l'avancement du mini-projet **MedAppoint (Groupe 6)
 
 | Tâche | Responsable | Statut | Notes |
 | :--- | :---: | :---: | :--- |
-| Configuration DataSource JTA sur WildFly pointant vers la BDD commune | 👤 Dev B | ⬜ À faire | |
-| Configuration `persistence.xml` avec `<shared-cache-mode>NONE</shared-cache-mode>` | 👤 Dev B | ⬜ À faire | Indispensable pour synchro JDBC/JPA |
-| Création des entités JPA (`Utilisateur`, `Medecin`, `Creneau`, `RendezVous`, `Consultation`, `LogAudit`) | 👤 Dev B | ⬜ À faire | |
-| Configuration sécurité WildFly Elytron (`jdbc-realm` sur `utilisateurs`) | 👤 Dev B | ⬜ À faire | |
-| Implémentation `AuditServiceBean` avec `@TransactionAttribute(REQUIRES_NEW)` | 👤 Dev B | ⬜ À faire | Exigence 4.3 |
-| **Scénario Transactionnel 2** : `PlanningServiceBean` (`REQUIRED`) — absence médecin + rollback démo | 👤 Dev B | ⬜ À faire | Exigence 4.3 |
-| Implémentation `ConsultationServiceBean` (`@RolesAllowed({"MEDECIN"})`) | 👤 Dev B | ⬜ À faire | |
-| Implémentation `AdminServiceBean` (`@RolesAllowed({"SECRETAIRE", "ADMIN"})`) | 👤 Dev B | ⬜ À faire | |
-| Développement du client `client-staff-ejb` (authentification JNDI + menus Médecin & Secrétaire) | 👤 Dev B | ⬜ À faire | |
+| Configuration DataSource JTA sur WildFly pointant vers la BDD commune | 👤 Samir | ⬜ À faire | |
+| Configuration `persistence.xml` avec `<shared-cache-mode>NONE</shared-cache-mode>` | 👤 Samir | ⬜ À faire | Indispensable pour synchro JDBC/JPA |
+| Création des entités JPA (`Utilisateur`, `Medecin`, `Creneau`, `RendezVous`, `Consultation`, `LogAudit`) | 👤 Samir | ⬜ À faire | |
+| Configuration sécurité WildFly Elytron (`jdbc-realm` sur `utilisateurs`) | 👤 Samir | ⬜ À faire | |
+| Implémentation `AuditServiceBean` avec `@TransactionAttribute(REQUIRES_NEW)` | 👤 Samir | ⬜ À faire | Exigence 4.3 |
+| **Scénario Transactionnel 2** : `PlanningServiceBean` (`REQUIRED`) — absence médecin + rollback démo | 👤 Samir | ⬜ À faire | Exigence 4.3 |
+| Implémentation `ConsultationServiceBean` (`@RolesAllowed({"MEDECIN"})`) | 👤 Samir | ⬜ À faire | |
+| Implémentation `AdminServiceBean` (`@RolesAllowed({"SECRETAIRE", "ADMIN"})`) | 👤 Samir | ⬜ À faire | |
+| Développement du client `client-staff-ejb` (authentification JNDI + menus Médecin & Secrétaire) | 👤 Samir | ⬜ À faire | |
 
 ---
 

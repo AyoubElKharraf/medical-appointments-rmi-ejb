@@ -1,6 +1,6 @@
 # 🦅 Module `med-ejb-server/` — Composants EJB3 & JPA sur WildFly
 
-> **Responsable :** 👤 Développeur B  
+> **Responsable :** 👤 Samir (Dev B)  
 > **Livrable associé :** #5 — *Le code source des composants EJB*  
 > **Dépendances :** `med-common` + Jakarta EE / EJB API + JPA (Hibernate sous WildFly)
 

@@ -1,6 +1,6 @@
 # 📐 Module `docs/` — Conception UML & Scénario de Démonstration
 
-> **Responsable :** 🤝 Binôme (A & B)  
+> **Responsable :** 🤝 Binôme (AYOUB & Samir)  
 > **Livrables associés :** #1 (Cas d'utilisation), #2 (Diagramme de classes), #3 (Schéma BDD), #8 (Démonstration)
 
 ---

@@ -1,6 +1,6 @@
 # 🩺 Sous-module `client-staff-ejb/` — Client Médecin & Secrétaire (WildFly EJB)
 
-> **Responsable :** 👤 Développeur B  
+> **Responsable :** 👤 Samir (Dev B)  
 > **Dépendances :** `med-common` + `wildfly-ejb-client-bom` (client JNDI WildFly)
 
 ---

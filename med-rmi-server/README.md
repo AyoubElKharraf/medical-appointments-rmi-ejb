@@ -1,6 +1,6 @@
 # ☕ Module `med-rmi-server/` — Serveur Java RMI (Pôle Patient)
 
-> **Responsable :** 👤 Développeur A  
+> **Responsable :** 👤 AYOUB (Dev A)  
 > **Livrable associé :** #4 — *Le code source des services RMI*  
 > **Dépendances :** `med-common` + Driver JDBC (PostgreSQL / MySQL)
 

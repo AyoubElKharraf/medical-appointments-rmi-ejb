@@ -1,6 +1,6 @@
 # 🧑‍⚕️ Sous-module `client-patient-rmi/` — Client Patient (Java RMI)
 
-> **Responsable :** 👤 Développeur A  
+> **Responsable :** 👤 AYOUB (Dev A)  
 > **Dépendances :** `med-common`
 
 ---

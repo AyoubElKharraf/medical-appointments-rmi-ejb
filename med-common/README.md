@@ -1,6 +1,6 @@
 # 📦 Module `med-common/` — Contrats, DTOs & Exceptions Partagés
 
-> **Responsable principal :** 👤 Développeur A (interfaces RMI & DTOs) avec 👤 Développeur B (interfaces EJB `@Remote`)  
+> **Responsable principal :** 👤 AYOUB (interfaces RMI & DTOs) avec 👤 Samir (interfaces EJB `@Remote`)  
 > **Dépendances :** Aucune dépendance vers RMI Server ou EJB Server (module pur Java + API Jakarta EJB pour `@Remote`).
 
 ---
