@@ -2,6 +2,8 @@
 
 Ce document permet de suivre l'avancement du mini-projet **MedAppoint (Groupe 6)** par rapport aux exigences du cahier des charges (`Mini projet 2627.pdf`).
 
+> 🤖 **Note pour l'Agent IA :** Consultez [AGENTS.md](AGENTS.md) pour les règles de suivi. Après chaque tâche terminée, cochez automatiquement la ligne correspondante ici (`⬜ À faire` → `✅ Fait`, `[ ]` → `[x]`) ainsi que dans le `README.md` du module concerné.
+
 **Légende des responsables :**
 - 👤 **Dev A (Moi)** : Socle commun, Serveur RMI/JDBC, Client Patient
 - 👤 **Dev B (Collègue)** : Base de données, Serveur EJB/JPA/WildFly, Client Médecin & Secrétaire

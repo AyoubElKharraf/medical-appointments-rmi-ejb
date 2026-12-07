@@ -1,0 +1,89 @@
+# ==========================================
+# Maven & Java Build Artifacts
+# ==========================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / JBoss Tools
+.classpath
+.project
+.settings/
+bin/
+.apt_generated/
+.apt_generated_tests/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ==========================================
+# Logs, Base de données locale & Secrets
+# ==========================================
+*.log
+logs/
+*.db
+*.sqlite
+*.h2.db
+
+# Fichiers de configuration locale / mots de passe (ne pas pousser sur GitHub)
+*.local.properties
+db.properties
+.env
+.env.*
+
+# ==========================================
+# Serveur WildFly (si téléchargé localement dans le repo)
+# ==========================================
+wildfly*/
+standalone/data/
+standalone/tmp/
+standalone/log/
+
+# ==========================================
+# Fichiers Système (Windows / macOS / Linux)
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+*.swp
+*.swo
